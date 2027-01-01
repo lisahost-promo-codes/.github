@@ -1,144 +1,149 @@
-Faconhost 值得选购的主要是洛杉矶联通 AS9929 这一条产品线。1 核 1G、15GB NVMe、每月 500GB 流量、300Mbps 端口的入门款 **£17.5/年**，优惠码有效时 £15.75/年；电信、联通、移动三网回程统一走 9929，华东实测往返 132–152ms，美区主流流媒体和 ChatGPT 都能原生访问。
+The working lisahost promo code is `TS-CBP205DQJE`. It takes 10% off every plan LisaHost sells: monthly, quarterly, annual, and the annual specials. It also multiplies on top of the billing-cycle discount the checkout already applies, so an annual order using the code comes out about 28% below the monthly price. The cheapest annual plan currently listed is CNY 299, or **CNY 269.10 after the code**.
 
-商家本身存在不确定性：这家 2023 年 10 月在英国注册的小公司，第三方记录显示曾在 2025 年 10 月挂出休眠公告，而 2026 年的核验记录又显示官网照常在卖。下单前最好自己确认一遍当前的开通与工单状态，并且用最小金额起手，不要一开始就买年付。
+> **Default pick:** the US 9929 dual-ISP residential annual plan, CNY 499 before the code and **CNY 449.10** after, for anything that depends on the IP address looking like home broadband. Take the CNY 299 native-IP annual plan if nobody is scoring your IP, or the CNY 399 4837 residential annual if you want a 100 Mbps port for CNY 100 less and don't need the 9929 return route. 👉 [See the CNY 499/year US 9929 residential plan](https://lisahost.com/aff.php?aff=7175&pid=61)
 
-> **选购速览**
-> 默认推荐 **洛杉矶 AS9929 · 1 核 1GB**，£17.5/年，用 `10%OFF` 后 **£15.75/年**，个人博客、轻量站点、流媒体、自用代理都够。
-> 内存吃紧，需要同时跑面板、数据库和 Docker 容器，换 **2 核 2GB**，£27.99/年，折后多付 £9.44，内存、硬盘、流量同时翻倍；活动中的 2 核 2GB 款 £24.99/年更便宜，代价是流量降到 750GB。
-> 👉 [查看洛杉矶 AS9929 系列当前在售套餐](https://client.faconhost.com/order/forms/a/MTM3NA==)
+<img width="2641" height="1277" alt="image" src="https://github.com/user-attachments/assets/75c63cd5-99fb-4658-a2c8-8296267b743d" />
 
-## 全套餐价格表
+## Where the code goes, and the step that cancels it
 
-价格在 2026 年 12 月核对，币种为英镑。链接都指向 Faconhost 官方订购表单，具体型号在页面上选择。
+Paste `TS-CBP205DQJE` into the field labelled 优惠码 on the order confirmation page, then click 验证 (validate). If you type it and go straight to payment, you pay list price. The number to watch: the CNY 88/month US 9929 Basic plan should drop to CNY 79.20 the moment the code validates, and a CNY 845 annual order should fall to CNY 760.50.
 
-**洛杉矶 AS9929 系列（AMD EPYC 7502，KVM + NVMe）**
+The cart labels it a "10% renewal discount," and coupon listings show this code valid through **December 31, 2026**, which is today. LisaHost doesn't print an expiry on the code itself and rotates codes without notice. If the total doesn't move, check the announcement channel or open a ticket for the current one. Monthly, annual and annual-special plans are the ones confirmed to accept it; quarterly billing has not been confirmed.
 
-| 套餐 | 配置 | 流量 / 带宽 | 价格 | 计费周期 | 购买 |
+## Does it stack with annual billing?
+
+It does, and the billing-cycle discount is the bigger half of the saving. LisaHost's checkout discounts longer commitments before any coupon enters the picture: roughly 10% off quarterly, 20% off annual, 30% off two-year. The code then multiplies on top of that.
+
+| Billing cycle | Built-in cycle discount | Code on top | Total off the monthly-equivalent price |
+| --- | --- | --- | --- |
+| Monthly | none | 10% | 10% |
+| Quarterly | ~10% | 10% | ~19% |
+| Annual | 20% | 10% | ~28% |
+| Two-year | 30% | 10% | ~37% |
+
+Two worked examples, both from the US 9929 residential line:
+
+- The CNY 68/month Lite tier with the code is CNY 61.20 a month, CNY 734.40 over a year, and it keeps 1,000 GB of traffic a month. The CNY 499 annual special with the code is CNY 449.10 for the year with 600 GB a month. That is CNY 285 less for the year and 400 GB a month less traffic.
+- The CNY 88/month Basic tier with the code is CNY 950.40 over twelve months. The same tier on annual billing lists at CNY 845 (that already includes the 20% cycle discount) and drops to CNY 760.50 with the code, which is CNY 189.90 cheaper for identical service.
+
+On renewals, the cart's "renewal discount" label, the coupon listings and LisaHost's December 30 CERA promotion all describe this code as recurring, with renewals priced the same as the first order. LisaHost publishes no separate renewal price list, so the figure that repeats is the discounted cycle price. Confirm it on your first invoice.
+
+## Every current plan and price (checked December 31, 2026)
+
+Prices are in Chinese yuan (CNY); LisaHost bills in RMB and its checkout is in Chinese. Annual specials were re-checked on the annual-special page in mid-December, monthly tiers are the product-page figures, and the CERA numbers come from the promotion dated December 30, 2026. The CNY 199/year non-native plan that older coupon roundups still quote is no longer on the annual-special page; the cheapest listing is now the CNY 299 native-IP plan.
+
+### Annual and annual-special plans
+
+| Plan | Specs | Price (CNY) | After code | Billing | Buy |
 | --- | --- | --- | --- | --- | --- |
-| Los Angeles-Bronze-1G | 1 核 / 1GB / 15GB NVMe | 500GB / 300Mbps | £17.5 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 2G 活动款 | 2 核 / 2GB / 30GB NVMe | 750GB / 300Mbps | £24.99 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 2G 常规款 | 2 核 / 2GB / 30GB NVMe | 1TB / 300Mbps | £27.99 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 4G 款 | 4 核 / 4GB / 50GB NVMe | 1.5TB / 300Mbps | £56 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
+| US 9929 native IP | 1C/1GB/10GB NVMe, 50 Mbps, 400 GB/mo | 299 | 269.10 | Annual | [ US 9929 native annual](https://lisahost.com/aff.php?aff=7175) |
+| US 9929 dual-ISP residential, Los Angeles | 1C/1GB/10GB, 50 Mbps, 600 GB/mo | 499 | 449.10 | Annual | [ US 9929 residential annual](https://lisahost.com/aff.php?aff=7175&pid=61) |
+| US 4837 dual-ISP residential | 1C/1GB/10GB, 100 Mbps, 600 GB/mo | 399 | 359.10 | Annual | [ US 4837 residential annual](https://lisahost.com/aff.php?aff=7175) |
+| US New York dual-ISP residential | 1C/1GB/10GB, 100 Mbps, 600 GB/mo | 399 | 359.10 | Annual | [ New York residential annual](https://lisahost.com/aff.php?aff=7175) |
+| US Chicago dual-ISP residential | 1C/1GB/10GB, 100 Mbps, 600 GB/mo | 399 | 359.10 | Annual | [ Chicago residential annual](https://lisahost.com/aff.php?aff=7175) |
+| US Seattle static home-broadband VDS | 1C/1GB/10GB, 100 Mbps, 1,000 GB/mo | 899 | 809.10 | Annual | [ US home-broadband VDS annual](https://lisahost.com/aff.php?aff=7175) |
+| Hong Kong CMI three-network direct, Lite | 1C/1GB/10GB, 50 Mbps, 600 GB/mo | 566 | 509.40 | Annual | [ Hong Kong CMI annual](https://lisahost.com/aff.php?aff=7175&pid=97) |
+| Hong Kong iCable dual-ISP residential | 1C/1GB/10GB, 100 Mbps, 1,000 GB/mo | 699 | 629.10 | Annual | [ Hong Kong iCable annual](https://lisahost.com/aff.php?aff=7175&pid=188) |
+| Hong Kong HGC dual-ISP residential | 1C/1GB/10GB, 50 Mbps, 600 GB/mo | 799 | 719.10 | Annual | [ Hong Kong HGC annual](https://lisahost.com/aff.php?aff=7175&pid=127) |
+| Japan native IP | 1C/1GB/10GB, 100 Mbps, 600 GB/mo | 499 | 449.10 | Annual | [ Japan native IP annual](https://lisahost.com/aff.php?aff=7175&pid=96) |
+| Japan ISP residential VDS | 1C/1GB/10GB, 100 Mbps, 1,000 GB/mo | 899 | 809.10 | Annual | [ Japan residential VDS annual](https://lisahost.com/aff.php?aff=7175&pid=147) |
+| Korea dual-ISP static residential | 1C/1GB/10GB, 50 Mbps, 1,000 GB/mo | 699 | 629.10 | Annual | [ Korea static residential annual](https://lisahost.com/aff.php?aff=7175&pid=134) |
+| Singapore native IP | 1C/1GB/10GB, 300 Mbps, 2,000 GB/mo | 466 | 419.40 | Annual | [ Singapore native annual](https://lisahost.com/aff.php?aff=7175&pid=75) |
+| UK dual-ISP residential, annual special | 1C/1GB/10GB, 300 Mbps, 2,000 GB/mo | 466 | 419.40 | Annual | [ UK residential annual special](https://lisahost.com/aff.php?aff=7175&pid=173) |
+| Germany 9929 dual-stack native IPv4+IPv6 | 1C/1GB/10GB, 50 Mbps, 600 GB/mo | 499 | 449.10 | Annual | [ Germany 9929 annual](https://lisahost.com/aff.php?aff=7175) |
+| Germany dual-ISP residential VDS | 1C/1GB/10GB, 100 Mbps, 1,000 GB/mo | 1,099 | 989.10 | Annual | [ Germany residential VDS annual](https://lisahost.com/aff.php?aff=7175&pid=167) |
+| Taiwan native IP, Lite | 1C/1GB/10GB, 100 Mbps, 2,000 GB/mo | 766 | 689.40 | Annual | [ Taiwan native annual](https://lisahost.com/aff.php?aff=7175&pid=82) |
+| Vietnam dual-ISP residential | 1C/1GB/10GB, 100 Mbps, 1,000 GB/mo | 699 | 629.10 | Annual | [ Vietnam residential annual](https://lisahost.com/aff.php?aff=7175&pid=196) |
 
-Bronze-1G 另有 £7.00/月的月付价格；第三方在 2026 年 9 月的核验中记录该系列常规档位处在 £4.99–£7.00/月区间。月付还是年付划算，要按自己能用多久来算，不要只看首期价。
+### US 9929 dual-ISP residential (Los Angeles), monthly tiers
 
-**荷兰阿姆斯特丹（电信 CN2 GIA + 联通/移动 AS9929，AMD Ryzen 9 7950X）**
-
-| 套餐 | 配置 | 流量 / 带宽 | 价格 | 计费周期 | 购买 |
+| Plan | Specs | Price (CNY) | After code | Billing | Buy |
 | --- | --- | --- | --- | --- | --- |
-| 512M 活动款 | 1 核 / 512MB / 10GB NVMe | 250GB / 200Mbps | £12 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 512M 常规款 | 1 核 / 512MB / 10GB NVMe | 500GB / 200Mbps | £22 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 1G 款 | 1 核 / 1GB / 20GB NVMe | 750GB / 200Mbps | £36 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 2G 款 | 2 核 / 2GB / 30GB NVMe | 1TB / 200Mbps | £52.5 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Netherlands-KVM-VDS | 2 核 / 4GB / 80GB NVMe（独享 CPU） | 1TB / 1Gbps | £38.70 季付、£129 年付 | 季付 / 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
+| Lite | 1C/1GB/10GB, 50 Mbps, 1,000 GB | 68 | 61.20 | Monthly | [ 9929 Lite monthly](https://lisahost.com/aff.php?aff=7175) |
+| Basic | 1C/1GB/20GB, 60 Mbps, 2,000 GB | 88 | 79.20 | Monthly | [ 9929 Basic monthly](https://lisahost.com/aff.php?aff=7175) |
+| Advanced | 2C/2GB/40GB, 80 Mbps, 4,000 GB | 158 | 142.20 | Monthly | [ 9929 Advanced monthly](https://lisahost.com/aff.php?aff=7175) |
+| Deluxe | 4C/4GB/80GB, 100 Mbps, 8,000 GB | 899 | 809.10 | Monthly | [ 9929 Deluxe monthly](https://lisahost.com/aff.php?aff=7175) |
+| Unlimited Lite | 2C/2GB/40GB, 20 Mbps, unmetered | 498 | 448.20 | Monthly | [ 9929 Unlimited Lite](https://lisahost.com/aff.php?aff=7175) |
+| Unlimited Pro | 4C/4GB/80GB, 50 Mbps, unmetered | 1,288 | 1,159.20 | Monthly | [ 9929 Unlimited Pro](https://lisahost.com/aff.php?aff=7175) |
 
-**香港（三网直连，AMD Ryzen 9 7900X，端口 100Mbps）**
+### Other US lines, monthly and quarterly
 
-| 套餐 | 配置 | 流量 / 带宽 | 价格 | 计费周期 | 购买 |
+| Plan | Specs | Price (CNY) | After code | Billing | Buy |
 | --- | --- | --- | --- | --- | --- |
-| 512M 款 | 1 核 / 512MB / 10GB NVMe | 500GB / 100Mbps | £27.99 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 1G 款 | 1 核 / 1GB / 20GB NVMe | 750GB / 100Mbps | £44.5 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| 2G 款 | 2 核 / 2GB / 30GB NVMe | 1TB / 100Mbps | £60.5 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Hong Kong-Gold-2G | 2 核 / 2GB / 30GB NVMe | 1000GB / 100Mbps | £24.50 | 来源未标周期 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
+| US 4837 dual-ISP residential | 1C/1GB/20GB, 300 Mbps, 3,000 GB | 68 | 61.20 | Monthly | [ 4837 monthly](https://lisahost.com/aff.php?aff=7175) |
+| US New York dual-ISP residential | 1C/1GB/20GB, 300 Mbps, 3,000 GB | 68 | 61.20 | Monthly | [ New York monthly](https://lisahost.com/aff.php?aff=7175) |
+| US Chicago dual-ISP residential | 1C/1GB/20GB, 300 Mbps, 3,000 GB | 68 | 61.20 | Monthly | [ Chicago monthly](https://lisahost.com/aff.php?aff=7175) |
+| US CN2 GIA, Basic | 1C/1GB/20GB, 15 Mbps, 500 GB both ways | 122 | 109.80 | Quarterly | [ CN2 GIA Basic quarterly](https://lisahost.com/aff.php?aff=7175) |
+| US CERA high-defense CN2 GIA, Lite | 1C/512MB/10GB, 10 Mbps, 100 GB both ways | 40 | 36.00 | Monthly | [ CERA high-defense Lite](https://lisahost.com/aff.php?aff=7175) |
+| US CERA high-defense CN2 GIA, Advanced | 2C/2GB/20GB, 25 Mbps, 1,200 GB both ways | promo | 230.40* | Quarterly | [ CERA Advanced quarterly](https://lisahost.com/aff.php?aff=7175&pid=34) |
+| US CERA high-defense CN2 GIA, Deluxe | 4C/4GB/40GB, 50 Mbps, 3,000 GB both ways | promo | 356.40* | Monthly | [ CERA Deluxe monthly](https://lisahost.com/aff.php?aff=7175&pid=35) |
+| US static residential VDS | 1C/1GB/20GB, 100 Mbps, 3,000 GB | 169 | 152.10 | Monthly | [ US static residential VDS](https://lisahost.com/aff.php?aff=7175) |
 
-**新加坡（CN2 / CTG，AMD EPYC）**
+\* The CERA Advanced and Deluxe figures are the promo prices published on December 30, 2026 with the code already applied.
 
-| 套餐 | 配置 | 流量 / 带宽 | 价格 | 计费周期 | 购买 |
+### Other regions, monthly entry tiers
+
+| Plan | Specs | Price (CNY) | After code | Billing | Buy |
 | --- | --- | --- | --- | --- | --- |
-| 2G 1Gbps 款 | 2 核 EPYC 7282 / 2GB / 40GB NVMe | 400GB / 1Gbps | £119 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Singapore-2G-Alpha | 2 核 / 2GB / 30GB NVMe | 300GB / 500Mbps | £139.99 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Singapore-4G-Beta | 4 核 / 4GB / 50GB NVMe | 600GB / 500Mbps | £237.90 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Singapore-8G-Gamma | 8 核 / 8GB / 100GB NVMe | 1TB / 1Gbps | £472.90 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
+| Hong Kong CMI three-network direct | 1C/1GB/20GB, 30 Mbps, 1,000 GB | 88 | 79.20 | Monthly | [ Hong Kong CMI monthly](https://lisahost.com/aff.php?aff=7175) |
+| Hong Kong iCable dual-ISP residential | 1C/1GB/10GB, 100 Mbps, 2,000 GB | 88 | 79.20 | Monthly | [ Hong Kong iCable monthly](https://lisahost.com/aff.php?aff=7175) |
+| Hong Kong HGC dual-ISP residential | 1C/1GB/10GB, 50 Mbps, 1,000 GB | 99 | 89.10 | Monthly | [ Hong Kong HGC monthly](https://lisahost.com/aff.php?aff=7175) |
+| Japan native IP | 1C/1GB/10GB, 300 Mbps, 3,000 GB | 88 | 79.20 | Monthly | [ Japan native monthly](https://lisahost.com/aff.php?aff=7175) |
+| Korea dual-ISP residential | 1C/1GB/20GB, 100 Mbps, 3,000 GB | 99 | 89.10 | Monthly | [ Korea residential monthly](https://lisahost.com/aff.php?aff=7175) |
+| Singapore native IP | 1C/1GB/10GB, 300 Mbps, 6,000 GB | 68 | 61.20 | Monthly | [ Singapore native monthly](https://lisahost.com/aff.php?aff=7175) |
+| UK dual-ISP residential, Basic | 1C/1GB/10GB, 300 Mbps, 6,000 GB | 68 | 61.20 | Monthly | [ UK residential Basic](https://lisahost.com/aff.php?aff=7175&pid=98) |
+| UK dual-ISP residential, Advanced | 2C/2GB/20GB, 500 Mbps, 8,000 GB | 100 | 90.00 | Monthly | [ UK residential Advanced](https://lisahost.com/aff.php?aff=7175&pid=99) |
+| UK dual-ISP residential, Deluxe | 4C/4GB/40GB, 1 Gbps, 20,000 GB | 300 | 270.00 | Monthly | [ UK residential Deluxe](https://lisahost.com/aff.php?aff=7175&pid=100) |
+| UK dual-ISP residential, Unlimited Lite | 2C/2GB/40GB, 200 Mbps, unmetered | 398 | 358.20 | Monthly | [ UK Unlimited Lite](https://lisahost.com/aff.php?aff=7175&pid=101) |
+| UK dual-ISP residential, Unlimited Pro | 4C/4GB/80GB, 500 Mbps, unmetered | 1,588 | 1,429.20 | Monthly | [ UK Unlimited Pro](https://lisahost.com/aff.php?aff=7175&pid=102) |
+| Germany 9929 dual-stack native | 1C/1GB/10GB, 50 Mbps, 2,000 GB | 68 | 61.20 | Monthly | [ Germany 9929 monthly](https://lisahost.com/aff.php?aff=7175) |
+| Taiwan native IP, Advanced | 2C/2GB/20GB, 100 Mbps, 5,000 GB | 99 | 89.10 | Monthly | [ Taiwan native monthly](https://lisahost.com/aff.php?aff=7175) |
+| Vietnam dual-ISP residential | 1C/1GB/20GB, 100 Mbps, 3,000 GB | 88 | 79.20 | Monthly | [ Vietnam residential monthly](https://lisahost.com/aff.php?aff=7175) |
 
-**洛杉矶 Xeon 系列（Intel Gold 6230R，普通国际线路 Cogent / Arelion，非大陆优化）**
+Each regional line also sells two or three larger monthly tiers above the entry plan. They sit on the product pages and none of them changes the recommendation below.
 
-| 套餐 | 配置 | 流量 / 带宽 | 价格 | 计费周期 | 购买 |
-| --- | --- | --- | --- | --- | --- |
-| Xeon 512M 特价 | 1 核 / 512MB / 20GB NVMe | 1TB / 1Gbps | £8.49 | 年付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Xeon-Bronze-1G | 1 核 / 1GB / 20GB NVMe | 2TB / 1Gbps | £4.70 | 月付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Xeon-Silver-2G | 2 核 / 2GB / 35GB NVMe | 4TB / 1Gbps | £8.70 | 月付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Xeon-Gold-4G | 4 核 / 4GB / 50GB NVMe | 6TB / 1Gbps | £17.50 | 月付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
-| Xeon-Platinum-8G | 8 核 / 8GB / 100GB NVMe | 2Gbps | £34.70 | 月付 | [ 查看该套餐](https://client.faconhost.com/order/forms/a/MTM3NA==) |
+## Which one to buy
 
-Xeon 这一组的 Bronze / Silver / Gold 三档，另有来源记作季付（£4.7、£8.7、£17.5 每季）并标注缺货，月付与季付的差异请以结账页为准。该系列使用普通国际线路，回国平均延迟约 171ms，且经 Cogent、Telia 绕行，不适合做面向国内访客的站。
+The CNY 499 US 9929 dual-ISP residential annual is the plan most code-seekers should end up on, at CNY 449.10 with the code, roughly CNY 37 a month. The two neighbours on the price list both make sense only in narrow cases.
 
-## 当前是否还能购买：需要先确认商家状态
+Against the CNY 299 native-IP annual: you pay CNY 200 a year, about CNY 17 a month, for the residential attribute on a dual-ISP home-broadband IP and 200 GB more traffic a month (600 GB against 400 GB). If you are running TikTok profiles, ad accounts or marketplace seller accounts, that CNY 200 is the cheapest line item in the operation. If you want a personal proxy or a test box, it is money wasted, and the CNY 299 plan is the right one.
 
-官网现在还能下单，不过有一条公告值得先看一眼。
+Against the CNY 399 4837 annual: the cheaper plan has the faster port, 100 Mbps against 50 Mbps, with the same 600 GB. You are not paying more for bandwidth. You are paying CNY 100 a year for the 9929 return route, the one people mean when they talk about evening peak stability from mainland China. Pick 4837 if your users are in the US or you don't care about the China path, and pick 9929 if you do.
 
-Faconhost Ltd. 2023 年 10 月在英国注册，公司号 15219737，是 RIPE 会员单位，有自有 ASN（AS216001）。机房四个：洛杉矶、阿姆斯特丹、香港、新加坡。支持支付宝、PayPal、Visa / Mastercard、Apple Pay、Google Pay，后台提供中文工单，支付和沟通这两样对国内用户是实在的加分。
+If mainland latency is the whole point, Hong Kong CMI at CNY 566 a year, CNY 509.40 with the code, is the low-latency choice, with LisaHost claiming a three-network average around 50 ms. The US CN2 GIA and CERA high-defense lines are the other option, and both have a trial, so test before committing to a year.
 
-第三方目录站 wubase 的品牌页挂着一则公告：公司已在 2025 年 10 月向英国 Companies House 申请休眠（Dormant Company）状态，暂停一切运营活动，团队称成员康复后恢复。另一方面，1vps.top 在 2026 年 9 月 28 日的核验记录里，官网客户中心和工单系统仍能查到在售套餐；2026 年 10 月也还有测评站发出洛杉矶机器的实机测评。两条信息对不上，没人能保证你下单那一刻厂家处在哪个状态。
+Three lines to skip unless your target is local: New York, Chicago, Vietnam and the UK are all described by LisaHost as not mainland-optimized, with relaying through Hong Kong or Japan recommended. Taiwan does not support TikTok according to LisaHost, which rules it out for the most common use case.
 
-能做的就是先按最小金额试一单，确认开机、网络、工单响应都正常，再考虑升级或续期。别把三年备份压在年付上。
+If you need a UK residential address for BBC iPlayer or TikTok UK, the CNY 466 annual special is the entry point at CNY 419.40, and the monthly ladder goes up to unmetered at CNY 398. 👉 [Browse the UK plans and their current prices](https://lisahost.com/aff.php?aff=7175&gid=14)
 
-👉 [到 Faconhost 订购页看当前还能下单哪些套餐](https://client.faconhost.com/order/forms/a/MTM3NA==)
+## The CNY 2 trial, the 48-hour refund, and what cancels it
 
-另外两条贴着付款按钮：特惠活动款通常不支持无理由退款；新购实例如果开机发现 IP 受限，需要在 24 小时内提交工单免费更换，超时或已产生流量就得按次交工单处理费。
+The US CN2 GIA and CERA high-defense lines have a trial at CNY 2 for one day: 1 core, 1 GB RAM, 10 GB disk, 1 GB traffic. Trial fees are not refundable.
 
-## £17.5 这台机器处于什么水平
+Every standard product carries a 48-hour refund from provisioning, with exceptions written into the terms: traffic used beyond 5% of the allocation or 20 GB, whichever is smaller, voids it; setup and payment-processing fees are not returned; abuse voids it; and buying more than four VPS in one order or a short window and then cancelling in bulk is treated as refund abuse. After 48 hours, requests are handled case by case and you give up the right to a refund. USDT payments are refunded to your LisaHost balance, not the wallet. One review reports Alipay refunds going back to Alipay with a processing deduction, and a Trustpilot complaint from January 2026 says a refund did not come back to the original payment method automatically. A third-party review adds that the two most expensive lines carry their own refund labels that override the standard promise.
 
-按第三方测评数据，硬件和网络都明显超出这个价位。
+IP replacement is free but time-boxed. LisaHost's announcement channel promises one free swap within 48 hours of provisioning, while reviewer summaries of the terms say 24 hours; after the window, replacements cost money and the fee is not published. Score the delivered IP on day one, not day three.
 
-**硬件。** 母机 AMD EPYC 7502（32 核 64 线程），KVM 虚拟化，NVMe 阵列。1 核 1G 配置跑 UnixBench 拿到 1641.7 分，测评文章称这是它测过的 1C1G 机型里少见的高分，多数同类在 1000 以下。FIO 4K 混合读写 327.78 MB/s（81.9k IOPS），1M 块顺序吞吐 4.45 GB/s，跑 MySQL 或并发建站没有 I/O 瓶颈。
+👉 [Open LisaHost's plan list and start with the CNY 2/day CN2 GIA trial](https://lisahost.com/aff.php?aff=7175)
 
-**一个坑要先说：** 1GB 内存机型默认没有 SWAP，装面板、跑编译或吃内存的测试脚本会触发 OOM。上机第一件事是挂 1–2GB swap。
+## Things that trip buyers up
 
-**网络。** 洛杉矶机房在 FastNet Data（AS8796），与 Kurun 同源设施。三网回程全部进入联通 AS9929，从洛杉矶直入大陆骨干。2024 年 4 月的 12 个国内测试点三网全是 9929，2026 年 10 月的复测也基本一致，只有个别节点出现 4837；官方口径是海缆故障或骨干维护时临时调度到 4837 备用路由。
+- Homepage price against product page. The homepage advertises the CN2 GIA Basic from CNY 35/month; the product page lists CNY 122 per quarter, about CNY 40.70 a month. The cart is the real number.
+- SSH is not on port 22. New machines get a randomized SSH port stored in the panel, as an anti-brute-force measure.
+- Payment. Alipay and USDT only, no cards.
+- Traffic metering. CN2 GIA and CERA lines count traffic in both directions, so a 500 GB allowance is 250 GB each way. Other lines use a monthly quota.
+- China Mobile users. Official notices report congestion on the China-to-US path for the 38 and 154 residential segments on Mobile, with Telecom and Unicom unaffected, and point Mobile users to the 70 and 64 segments.
+- Network notices. In November 2026 LisaHost compensated 15 days and migrated customers affected by IP-level faults on the Los Angeles Astound VDS line, and in October it reported a partial fault on US 9929. Its UK upstream pulled an IP range, with migration to Sky lines under way and service time multiplied as compensation.
 
-**延迟与端口。** 华东地区 132–152ms，抖动 3ms 内外；洛杉矶本地内网 0.44ms，纽约 66ms，ping.pe 的丢包统计为 0。Iperf3 洛杉矶本地 286Mbps、纽约 238Mbps、伦敦 217Mbps，300Mbps 端口基本能跑满。
+## When a different host is cheaper
 
-**国内单线程速率要实话实说。** 同一次测评的国内单线程测试里，江苏镇江电信下行 47Mbps，杭州移动下行 10Mbps，上行反而能到 70–110Mbps。单线程抢不过大并发是跨境链路常态，别指望拿它做国内下载盘。
+If the IP class is not the point, this catalog is the wrong spend. Budget hosts billing in dollars beat the CNY 299 entry price for a plain KVM box, and the gap here reflects the IP, not markup. LisaHost is the right buy when a platform is checking the address, or when you want Hong Kong three-network routing at under CNY 50 a month equivalent. It sells no mainland China locations and no ICP filing support, publishes no service level guarantee, and the acceptable usage policy referenced by its terms is not published anywhere on the site, so treat it as an IP vendor with a 48-hour test window rather than a general-purpose host.
 
-**流媒体与 AI。** 分配的 FastNet Data IPv4 被 Netflix、Disney+、TikTok、YouTube Premium、Prime Video 识别为美国本地，ChatGPT 原生可用（Region: US）。HotStar 和 Viu 不支持，IPv6 环境下部分平台握手失败，需要时把 IPv6 关掉。
+## Before you pay
 
-## 优惠码用之前先算总价
+- Only need a clean native IP or a streaming box: CNY 299 annual native IP, CNY 269.10 with the code.
+- Accounts that need residential IPs: CNY 499 9929 annual, CNY 449.10 with the code.
+- Faster port and lower cash outlay: CNY 399 4837 annual, CNY 359.10 with the code, with New York and Chicago at the same price if you need the US East.
+- Mainland latency: Hong Kong CMI at CNY 566 annual, CNY 509.40 with the code, or test CN2 GIA and CERA at CNY 2/day first.
 
-官网首页挂的优惠码是 `10%OFF`，全场套餐通用。填在结账页的优惠码输入框里，点应用后总价会立刻变化；是否仍然有效，要以结账页显示的为准。
-
-折后算一遍：
-
-- 洛杉矶 1 核 1GB：£17.5 → **£15.75/年**
-- 洛杉矶 2 核 2GB：£27.99 → **£25.19/年**（活动款 £24.99 → £22.49/年）
-- 洛杉矶 4 核 4GB：£56 → **£50.4/年**
-- 荷兰活动款：£12 → **£10.8/年**
-
-按第三方活动页给的换算口径（£12 约 113 元、£24.99 约 235 元），入门款在 160 元上下的量级。走英镑结算，支付宝或 PayPal 按渠道汇率扣款，可能另收货币转换费。
-
-续费价官网没有单独公布。第三方在 2026 年 9 月的核验里记录 Bronze 基础系列常规档位在 £4.99–£7.00/月，折成一年不便宜。付款前在后台发票页确认续费金额，再决定续不续。
-
-👉 [去 Faconhost 订购页核对折后总价](https://client.faconhost.com/order/forms/a/MTM3NA==)
-
-## 四个机房怎么选
-
-**面向国内访客，选洛杉矶 AS9929。** 三网统一 9929，国内延迟最均匀，价格也是全站最低一档，年付 £17.5。这条线是这家商家的主打。
-
-**电信用户想要双程 CN2 GIA，看荷兰。** 电信回程走 AS4809 CN2 GIA，联通和移动走 AS9929。代价是物理距离，广州到阿姆斯特丹的 traceroute 在 180–200ms 区间。活动款 £12/年，512MB 内存、250GB 流量，只够做极轻量用途。
-
-**在意延迟且业务很小，选香港。** 三网直连，端口只有 100Mbps，入门 £27.99/年。同一家香港机型测评过 2 核 2GB 的 Geekbench 5 单核 2040 分，性能不弱，但套餐单价明显高于洛杉矶。
-
-**东南亚业务或需要 1Gbps 端口，选新加坡。** 三网回程走 CN2/CTG，上游 XTOM，国内平均延迟 102ms。入门 £119–£139.99/年，比洛杉矶贵出一个量级，纯国内个人用途不值这笔钱。
-
-**只做落地或海外节点，看洛杉矶 Xeon。** £8.49/年的 512MB 是国际线路，回国平均延迟 171ms，还绕路，不适合做给国内人看的站。它的价值在原生 IP 和流媒体：Netflix、Disney+、YouTube Premium、Amazon Prime Video、Spotify、ChatGPT、Gemini 都能用，同系列 1Gbps 端口也大。
-
-## 条款里没写在价格页上的限制
-
-1. 1GB 内存机型默认无 SWAP，需要自己挂载。
-2. 禁止连续占满 CPU 超过 2 小时，禁止安装 Windows 系统。
-3. 更换 IP、PUSH 迁移按次收费，香港机房的记录是每项 5 英镑。
-4. 退款条款在不同来源里说法不一：政策表写新注册 3 天内全额退款、老用户 7 天内按比例退并扣手续费；另有记录写 7 天内可退（需符合 TOS）；活动特惠款通常不支持无理由退款。以商家 TOS 和工单回复为准。
-5. 后台是 VirtFusion 风格的自建面板，能重装系统、看流量用量、关机重启，功能不多。
-
-## 哪些人不适合购买
-
-要装 Windows 的，条款直接禁止。要长期占满 CPU 跑转码、爬虫、渲染的，2 小时限制会直接中断服务。需要大厂 SLA、随时扩容、随时有人接电话的，这是一家注册两年多的小商家。不愿意承担商家停业风险的，直接跳过，或者只买月付。
-
-## 最后的选择规则
-
-只需要一台跑给自己的小站，或者一个国内访问顺畅的轻量节点，选 **洛杉矶 AS9929 · 1 核 1GB，折后 £15.75/年**，够用，也是这条线上最便宜的一档。
-
-要同时跑面板、数据库和几个容器，折后多付 £9.44 换 2 核 2GB（£27.99 → £25.19）；活动中的 2 核 2GB 款 £24.99 折后 £22.49 更省，代价是月流量从 1TB 降到 750GB。三网之外，1024MB 内存以下的档位都不要指望跑重活。
-
-下单前确认两件事：结账页上 `10%OFF` 是否还能用、发票页写的续费金额是多少；先买最短周期，确认新机能正常开通，再谈长周期。
-
-👉 [前往 Faconhost 官方订购页选择套餐](https://client.faconhost.com/order/forms/a/MTM3NA==)
+Two things to confirm at checkout: that the code field has been validated and the total dropped, with CNY 79.20 on the CNY 88 plan as your reference, and that the billing cycle you chose shows the cycle discount you expect. 👉 [Apply TS-CBP205DQJE at LisaHost's checkout](https://lisahost.com/aff.php?aff=7175)
